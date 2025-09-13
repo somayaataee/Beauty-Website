@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- font aawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- css style -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Beauty Website</title>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg custom-navbar" dir="ltr" aria-label="Main navigation">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./images/download.png" alt="Company Logo">
+        <span class="brand-text">Makeover</span>
+      </a>
+  
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#service">Our Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#sec-carousel">Testimonial</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#home"  data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+          <!-- section Home -->
+          <section class="sec-hom">
+
+            <div id="home" class="container">
+              <div class="row">
+                  <div class="col-md-6 img-home">
+                      <img src="./images/9.jpg" alt="">
+                  </div>
+                  <div class="col-md-6">
+                      <div class="right-side">
+                          <h3><span>BEAUTY SALON __</span> </h3>
+                          <h1>Glow Your Face <br>& Vitality With <br> Our Best Service</h1>
+                          <p><i class="fa-solid fa-check"></i>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                          <p><i class="fa-solid fa-check"></i>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                          <p><i class="fa-solid fa-check"></i>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      </div>
+                      <button class="btn"><a href="">services</a> </button>
+                      <button class=" btn1"><a href="">services</a> </button>
+                  </div>
+              </div>
+            </div>
+            </section>
+            
+          <!-- section about -->
+          <div id="about" class="contaner sec-about">
+            <div class="row">
+              <div class="col-sm-2 ">
+                <div class="card border-0">
+                  <img class="cart-image " src="./images/4.jpg" alt="">
+              </div>
+              <div class="card border-0">
+                <img class="cart-image img-row2" src="./images/5.jpg" alt="">
+            </div>
+              </div>
+              <div class="col-sm-2">
+                <div class="card border-0">
+                  <img class="cart-image " src="./images/7.jpg" alt="">
+              </div>
+              </div>
+
+              <div class="col-md-6">
+                <h3>About</h3>
+                <h1>Beauty is about<br>being comfortable<br>in your own skin</h1>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Perspiciatis ex praesentium esse quas totam natus libero aliquam nihil
+                     molestias voluptates cumque animi vitae autem, molestiae 
+                     dicta voluptate voluptas fugit harum?</p>
+                 <button class="btn"><a href="">Lern more</a> </button>
+              </div>
+            </div>           
+            </div>
+           
+<!-- section toggler -->
+<section id="slide" class="sec-tog">
+  <div class="image-slider">
+    <div class="image-track">
+      <img src="./images/1.jpg" alt="">
+      <img src="./images/2.jpg" alt="">
+      <img src="./images/3.jpg" alt="">
+      <img src="./images/4.jpg" alt="">
+      <img src="./images/5.jpg" alt="">
+      <!-- again-->
+      <img src="./images/6.jpg" alt="">
+      <img src="./images/7.jpg" alt="">
+      <img src="./images/8.jpg" alt="">
+      <img src="./images/9.jpg" alt="">
+      <img src="./images/3.jpg" alt="">
+      <img src="./images/4.jpg" alt="">
+      <img src="./images/5.jpg" alt="">
+    </div>
+  </div>
+   <!-- secton services -->
+            <section class="sec-service">
+              <div id="service" class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h3>services</h3>
+                        <h1>We are exprinced <br>in making you <br>More Beautiful</h1>
+                        <br>
+                        <hr style="font-weight:bolder; color: rgb(238, 86, 137) ;">
+                        <h1>Beauty <br>Treatments</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Perspiciatis ex praesentium esse quas totam natus libero aliquam nihil
+                             molestias voluptates cumque animi vitae autem, molestiae 
+                             dicta voluptate voluptas fugit harum?</p>
+                    </div>
+                    
+                      <div class="card ">
+                        <img src="./images/3.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                          <h5 class="card-title">Facial Extension</h5>
+                          <p>Some representative placeholder content for the first slide.</p>
+                          <p class="second-row">$ 349</p>
+                          <button class="btn"><a href="">Lern more</a> </button>
+                        </div>
+                      </div>
+                      <div class="card ">
+                        <img src="./images/8.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                          <h5 class="card-title">Herbal Skincare</h5>
+                          <p>Some representative placeholder content for the first slide.</p>
+                          <p class="second-row">$ 349</p>
+                          <button class="btn"><a href="">Lern more</a> </button>
+                        </div>
+                      </div>
+                </div>
+              </div>
+          </section> 
+          <!-- section testimonial -->
+            <section id="sec-carousel">
+              <div class="temp">
+               <h3>Best Sellers</h3>
+                 <h1>Beauty is about being comfortable in your own skin</h1>
+              </div>
+                 
+               <br>
+               <div id="carouselExampleCaptions" class="carousel slide">
+                 <div class="carousel-indicators">
+                   <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                   <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                   <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                 </div>
+                 <div class="carousel-inner">
+                   <div class="carousel-item active">
+                     <img src="./images/6.jpg" class=" w-100" alt="...">
+                     <div class="carousel-caption d-none d-md-block">
+                       <h5>Spot Reduction</h5>
+                       <p>Some representative placeholder content for the first slide.</p>
+                       <p class="second-row">$ 349</p>
+                     </div>
+                   </div>
+                   <div class="carousel-item">
+                     <img src="./images/1.jpg" class=" w-100" alt="...">
+                     <div class="carousel-caption d-none d-md-block">
+                       <h5>Eyelash Extension</h5>
+                       <p>Some representative placeholder content for the second slide.</p>
+                       <p class="second-row">$ 349</p>
+                     </div>
+                   </div>
+                   <div class="carousel-item">
+                     <img src="./images/2.jpg" class=" w-100" alt="...">
+                     <div class="carousel-caption d-none d-md-block">
+                       <h5>Herbal Skincare</h5>
+                       <p>Some representative placeholder content for the third slide.</p>
+                       <p class="second-row">$ 349</p>
+                     </div>
+                   </div>
+                 </div>
+                 <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                   <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                   <span class="visually-hidden">Previous</span>
+                 </button>
+                 <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                   <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                   <span class="visually-hidden">Next</span>
+                 </button>
+               </div>
+             </section>
+      </section>
+
+      <section id="contact" class="sec-contact">
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Contact US</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">FullName:</label>
+            <input type="text" class="form-control" id="recipient-name" placeholder="Enter your name..">
+          </div>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Email:</label>
+            <textarea class="form-control" id="message-text" placeholder="Enter your email.."></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Message:</label>
+            <textarea class="form-control" id="message-text" placeholder="Write your massage.."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Send message</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </section>
+      <!-- section footer -->
+      <section class="sec-footer">
+        <div class="container">
+          <div class="col-md-4">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+              <img src="./images/download.png" alt="Company Logo">
+              <span class="brand-text">Makeover</span>
+            </a>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+            <p><i class="fa-solid fa-phone"></i>   +9398765544</p>
+            <p><i class="fa-solid fa-envelope"></i>    makeover@gmail.com</p>
+            <div class="social">
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-facebook"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <h4>Quick Links</h4>
+            <ul>
+             <a href=""><li>Home</li></a> 
+             <a href=""><li>Abou us</li></a> 
+             <a href=""><li>services</li></a> 
+             <a href=""><li>contact</li></a> 
+            </ul>
+          </div>
+          <div class="col-md-4">
+           <h4>Legal</h4>
+            <ul>
+             <a href=""><li>PrivacyPolicy</li></a> 
+             <a href=""><li>Terms of service</li></a> 
+             <a href=""><li>Lawyer's corners</li></a> 
+            </ul>
+            <a href="#home"><button class="bn632-hover bn27">Back To Top</button></a>
+
+          </div>
+          </div>
+        </div>
+
+      </section>
+</body>       
+</html>
