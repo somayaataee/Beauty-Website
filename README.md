@@ -45,8 +45,10 @@ Restaurant/
 
 ##  Deployed (Render)
 
-[🔗 Open live demo — restaurant-ten-lime.vercel.app](https://restaurant-ten-lime.vercel.app/)
+[🔗 [Open live demo — beauty-website-seven.vercel.app](https://beauty-website-seven.vercel.app/)]
+
 
 
 ## License
 MIT © 2025
+
